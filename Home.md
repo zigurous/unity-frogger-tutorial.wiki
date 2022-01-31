@@ -1,6 +1,6 @@
 ## Links
 
-- [YouTube Video](https://youtu.be/GxlxZ5q__Tc)
+- [Tutorial Video](https://youtu.be/GxlxZ5q__Tc)
 - [Source Code](https://github.com/zigurous/unity-frogger-tutorial)
 - [Discord](https://discord.gg/DdYyWVb)
 
