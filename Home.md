@@ -6,7 +6,51 @@
 
 ## FAQs
 
+- [How to prevent too many movement inputs](#how-to-prevent-too-many-movement-inputs)
 - [My sprites are not displaying in the game](#my-sprites-are-not-displaying-in-the-game)
+
+---
+
+### How to prevent too many movement inputs
+
+If you press the movement inputs too quickly, frogger can become misaligned with the grid and possibly go out of bounds in unexpected ways. This is caused when a new leap animation is performed while the previous leap animation is still ongoing. One way to fix this is to add a cooldown after frogger leaps so they have to wait before leaping again. The cooldown will last only for the duration of the leap animation to finish.
+
+Let's first add a new variable to our `Frogger` class:
+```csharp
+private bool cooldown;
+```
+
+Then, in the `Move` function we will only proceed with the movement code if not on cooldown:
+```csharp
+private void Move(Vector3 direction)
+{
+    if (cooldown) {
+        return;
+    }
+
+    //...
+}
+```
+
+Finally, in the `Leap` coroutine function, we will set the the cooldown to true and false, respectively:
+```csharp
+private IEnumerator Leap(Vector3 destination)
+{
+    //...
+    // Start cooldown at beginning of coroutine
+    cooldown = true;
+
+    while (elapsed < duration)
+    {
+        // existing code...
+        yield return null;
+    }
+    
+    //...
+    // Stop cooldown at end of coroutine
+    cooldown = false;
+}
+```
 
 ---
 
