@@ -56,7 +56,7 @@ private IEnumerator Leap(Vector3 destination)
 
 ### My sprites are not displaying in the game
 
-There could be a few different reasons for this, but the main reason is likely that you have not changed the `Sorting Layer` and/or `Order in Layer` properties on your `SpriteRenderer` component. These properties determine the order in which sprites are rendered. Your sprites might be rendering behind your background elements, causing them not to be seen.
+There could be a few different reasons for this, but the main reason is likely that you have not changed the `Sorting Layer` and/or `Order in Layer` properties on your `SpriteRenderer` component. These properties determine the order in which sprites are rendered. Your sprites might be rendering behind your background elements causing them not to be seen.
 
 I recommend using the following `Order in Layer` values for your sprites:
 
