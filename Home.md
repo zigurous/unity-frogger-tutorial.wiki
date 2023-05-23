@@ -6,8 +6,15 @@
 
 ## FAQs
 
+- [Is the source project free to use anywhere?](#is-the-source-project-free-to-use-anywhere)
 - [How to prevent too many movement inputs](#how-to-prevent-too-many-movement-inputs)
 - [My sprites are not displaying in the game](#my-sprites-are-not-displaying-in-the-game)
+
+---
+
+### Is the source project free to use anywhere?
+
+Yes, you are free to use the source project of any of my tutorials for any purpose. However, keep in mind there still may be copyright and/or trademark laws that apply to the original material since most of the games I create for my tutorials are not original works by me. I make my tutorials for educational purposes only, but you are responsible for how you use the materials.
 
 ---
 
